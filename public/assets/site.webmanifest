@@ -1,0 +1,19 @@
+{
+  "name": "Robotbot",
+  "short_name": "Robotbot",
+  "description": "Projets web indépendants : chat éphémère, réseau social, jeux et navigateur.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f4f1e9",
+  "theme_color": "#f4f1e9",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

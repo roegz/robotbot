@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Robotbot — Projets web, jeux et navigateur</title>
+  <meta name="description" content="Robotbot rassemble des projets web indépendants : chat éphémère, réseau social, jeux et un navigateur léger. Open source, gratuit, sans e-mail ni numéro de téléphone.">
+  <meta name="author" content="Robotbot">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Robotbot">
+  <meta property="og:title" content="Robotbot — Projets web, jeux et navigateur">
+  <meta property="og:description" content="Chat éphémère, réseau social, jeux et bientôt un navigateur. Des projets gratuits, open source, sans e-mail ni numéro de téléphone.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Robotbot — Projets web, jeux et navigateur">
+  <meta name="twitter:description" content="Chat éphémère, réseau social, jeux et bientôt un navigateur. Des projets gratuits, open source, sans e-mail ni numéro de téléphone.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="assets/site.webmanifest">
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Robotbot — retour en haut">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle class="brand__pupil" cx="16" cy="16" r="2.25"/>
+        </svg>
+        <span class="brand__word">robotbot<span class="brand__dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__label">Menu</span>
+        <span class="nav-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Navigation principale" data-nav>
+        <a href="#projets">Projets</a>
+        <a href="#principes">Principes</a>
+        <a href="#apropos">À propos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <p class="header__note"><span class="dot dot--open" aria-hidden="true"></span>Open source</p>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Projets indépendants — 2026</p>
+        <h1 id="hero-title">Tout ce que<br>je <em>construis</em>,<br>au même endroit.</h1>
+        <p class="lede">Chat éphémère, réseau social, jeux et bientôt un navigateur. Des projets simples, gratuits et open source — sans e-mail, sans numéro de téléphone, sans prise de tête.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#projets">
+            Voir les projets
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+          </a>
+          <a class="link-arrow" href="#principes">
+            Les principes
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <ul class="hero__stats" aria-label="Chiffres clés">
+          <li><strong>05</strong><span>Projets</span></li>
+          <li><strong>03</strong><span>En ligne</span></li>
+          <li><strong>02</strong><span>En développement</span></li>
+        </ul>
+      </div>
+
+      <aside class="index" aria-labelledby="index-title">
+        <div class="index__head">
+          <h2 id="index-title">Index des projets</h2>
+          <span>05</span>
+        </div>
+        <ol class="index__list">
+          <li>
+            <a href="#chat">
+              <span class="index__num">01</span>
+              <span class="index__name">RobotbotChat V2</span>
+              <span class="index__status"><span class="dot dot--live" aria-hidden="true"></span>En ligne</span>
+            </a>
+          </li>
+          <li>
+            <a href="#poste">
+              <span class="index__num">02</span>
+              <span class="index__name">RobotbotPoste</span>
+              <span class="index__status"><span class="dot dot--live" aria-hidden="true"></span>En ligne</span>
+            </a>
+          </li>
+          <li>
+            <a href="#jeux">
+              <span class="index__num">03</span>
+              <span class="index__name">RobotbotJeux</span>
+              <span class="index__status"><span class="dot dot--live" aria-hidden="true"></span>En ligne</span>
+            </a>
+          </li>
+          <li>
+            <a href="#allerconiard">
+              <span class="index__num">04</span>
+              <span class="index__name">RobotbotAllerConiard</span>
+              <span class="index__status"><span class="dot dot--dev" aria-hidden="true"></span>En dev.</span>
+            </a>
+          </li>
+          <li>
+            <a href="#web">
+              <span class="index__num">05</span>
+              <span class="index__name">RobotbotWeb</span>
+              <span class="index__status"><span class="dot dot--dev" aria-hidden="true"></span>En dev.</span>
+            </a>
+          </li>
+        </ol>
+        <div class="index__foot">
+          <span>Mise à jour</span>
+          <span>Déc. 2026</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="projets" aria-labelledby="projets-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__label"><span>01</span>Projets</p>
+          <div>
+            <h2 class="section__title" id="projets-title">Ce qui tourne déjà, et ce qui arrive.</h2>
+            <p class="section__intro">Trois projets aboutis, deux encore en chantier. Les liens ouvrent directement les versions en ligne.</p>
+          </div>
+        </div>
+
+        <div class="projects">
+          <article class="project" id="chat">
+            <div class="project__meta">
+              <span class="project__num">01</span>
+              <span class="project__kind">Discussion</span>
+              <span class="status status--live"><span class="dot" aria-hidden="true"></span>En ligne</span>
+            </div>
+            <h3 class="project__title"><a href="https://robotbotchatv2.onrender.com" target="_blank" rel="noopener noreferrer">RobotbotChat <span class="project__version">V2</span></a></h3>
+            <p class="project__desc">Le chat de Robotbot, avec des posts qui s’effacent automatiquement au bout de 24&nbsp;h. Rien ne reste, tout recommence.</p>
+            <ul class="tags" aria-label="Catégories">
+              <li>Chat</li>
+              <li>Éphémère</li>
+              <li>24&nbsp;h</li>
+            </ul>
+            <a class="project__cta" href="https://robotbotchatv2.onrender.com" target="_blank" rel="noopener noreferrer">
+              <span class="project__url">robotbotchatv2.onrender.com</span>
+              <span class="project__open">Ouvrir
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </span>
+              <span class="visually-hidden">— RobotbotChat V2, nouvel onglet</span>
+            </a>
+          </article>
+
+          <article class="project" id="poste">
+            <div class="project__meta">
+              <span class="project__num">02</span>
+              <span class="project__kind">Réseau social</span>
+              <span class="status status--live"><span class="dot" aria-hidden="true"></span>En ligne</span>
+            </div>
+            <h3 class="project__title"><a href="https://robotbotposte.onrender.com" target="_blank" rel="noopener noreferrer">RobotbotPoste</a></h3>
+            <p class="project__desc">Un réseau social dans l’esprit de X : fil de posts, commentaires, amis et profils. Le tout sans e-mail ni numéro de téléphone.</p>
+            <ul class="tags" aria-label="Catégories">
+              <li>Fil</li>
+              <li>Commentaires</li>
+              <li>Profils</li>
+            </ul>
+            <a class="project__cta" href="https://robotbotposte.onrender.com" target="_blank" rel="noopener noreferrer">
+              <span class="project__url">robotbotposte.onrender.com</span>
+              <span class="project__open">Ouvrir
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </span>
+              <span class="visually-hidden">— RobotbotPoste, nouvel onglet</span>
+            </a>
+          </article>
+
+          <article class="project" id="jeux">
+            <div class="project__meta">
+              <span class="project__num">03</span>
+              <span class="project__kind">Jeu</span>
+              <span class="status status--live"><span class="dot" aria-hidden="true"></span>En ligne</span>
+            </div>
+            <h3 class="project__title"><a href="https://robotbotjeux.onrender.com" target="_blank" rel="noopener noreferrer">RobotbotJeux</a></h3>
+            <p class="project__desc">Du hockey sur glace en 1 contre 1 : face au bot ou avec tes potes. Un mode créatif est aussi de la partie.</p>
+            <ul class="tags" aria-label="Catégories">
+              <li>Hockey</li>
+              <li>1v1</li>
+              <li>Créatif</li>
+            </ul>
+            <a class="project__cta" href="https://robotbotjeux.onrender.com" target="_blank" rel="noopener noreferrer">
+              <span class="project__url">robotbotjeux.onrender.com</span>
+              <span class="project__open">Ouvrir
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </span>
+              <span class="visually-hidden">— RobotbotJeux, nouvel onglet</span>
+            </a>
+          </article>
+
+          <article class="project" id="allerconiard">
+            <div class="project__meta">
+              <span class="project__num">04</span>
+              <span class="project__kind">Jeu</span>
+              <span class="status status--dev"><span class="dot" aria-hidden="true"></span>En développement</span>
+            </div>
+            <h3 class="project__title"><a href="https://allerconiard.onrender.com" target="_blank" rel="noopener noreferrer">RobotbotAllerConiard</a></h3>
+            <p class="project__desc">Un FPS façon Counter-Strike, assumé plus brut que beau. Le projet est encore en développement, mais le prototype se visite déjà.</p>
+            <ul class="tags" aria-label="Catégories">
+              <li>FPS</li>
+              <li>Prototype</li>
+              <li>En dev.</li>
+            </ul>
+            <a class="project__cta" href="https://allerconiard.onrender.com" target="_blank" rel="noopener noreferrer">
+              <span class="project__url">allerconiard.onrender.com</span>
+              <span class="project__open">Prototype
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </span>
+              <span class="visually-hidden">— prototype RobotbotAllerConiard, nouvel onglet</span>
+            </a>
+          </article>
+        </div>
+
+        <article class="next" id="web" aria-labelledby="web-title">
+          <div class="next__meta">
+            <span>05 / Navigateur</span>
+            <span class="status status--dev"><span class="dot" aria-hidden="true"></span>En développement</span>
+          </div>
+          <div class="next__body">
+            <h3 class="next__title" id="web-title">Robotbot<span>Web</span></h3>
+            <div class="next__text">
+              <p class="next__lede">Un navigateur léger qui ne retient aucune donnée personnelle.</p>
+              <p>Le projet est encore en chantier. Aucune version n’est publiée pour l’instant, et ça risque de prendre du temps&nbsp;: je préfère sortir une base propre plutôt qu’une promesse.</p>
+              <span class="next__pending">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+                Pas encore disponible
+              </span>
+            </div>
+          </div>
+          <svg class="next__mark" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <rect x="4" y="4" width="192" height="192" rx="40" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="100" cy="100" r="52" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="100" cy="100" r="18" fill="currentColor"/>
+          </svg>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="principes" aria-labelledby="principes-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__label"><span>02</span>Principes</p>
+          <div>
+            <h2 class="section__title" id="principes-title">Ouvert, gratuit, sans conditions.</h2>
+            <p class="section__intro">Les mêmes règles pour tous les projets, sans petite ligne cachée au bas de la page.</p>
+          </div>
+        </div>
+
+        <div class="principles">
+          <article class="principle">
+            <span class="principle__num">01</span>
+            <h3>Open source</h3>
+            <p>Tous les projets sont ouverts. Le code peut être lu, forké et amélioré. Rien n’est enfermé dans une version fermée.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">02</span>
+            <h3>Gratuit</h3>
+            <p>Pas d’abonnement, pas de version premium, pas de publicité. L’accès complet ne coûte rien.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">03</span>
+            <h3>Sans e-mail</h3>
+            <p>Aucune adresse e-mail ni numéro de téléphone demandé. Quand un pseudo suffit, un pseudo suffit.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">04</span>
+            <h3>Vie privée</h3>
+            <p>Pas de traceur ni d’analyse d’audience sur ce site. RobotbotWeb est conçu pour ne conserver aucune donnée personnelle.</p>
+          </article>
+        </div>
+
+        <p class="principles__note"><strong>Hébergement.</strong> Les services tournent sur l’offre gratuite de Render. C’est ce qui permet de tout garder accessible sans abonnement — et ce qui explique les quelques secondes de réveil au premier chargement.</p>
+      </div>
+    </section>
+
+    <section class="section" id="apropos" aria-labelledby="apropos-title">
+      <div class="container about">
+        <div class="about__text">
+          <p class="section__label"><span>03</span>À propos</p>
+          <h2 class="about__statement" id="apropos-title">Pas d’e-mail. Pas de pub. Pas de revente.</h2>
+          <p>Robotbot rassemble des projets développés sur mon temps libre. Pas d’équipe, pas d’investisseurs, pas de feuille de route marketing&nbsp;: juste des idées que je construis jusqu’au bout.</p>
+          <p>Le rythme est volontairement lent. Je publie quand c’est stable, pas quand c’est à la mode. RobotbotWeb est le prochain gros morceau — et il prendra le temps qu’il faudra.</p>
+          <p class="about__signature">Développé sur le temps libre. Publié quand c’est prêt.</p>
+        </div>
+
+        <dl class="facts" aria-label="Robotbot en chiffres">
+          <div><dt>Projets</dt><dd>05</dd></div>
+          <div><dt>En ligne</dt><dd>03</dd></div>
+          <div><dt>En développement</dt><dd>02</dd></div>
+          <div><dt>Prix</dt><dd>0&nbsp;€</dd></div>
+          <div><dt>E-mail requis</dt><dd>Non</dd></div>
+          <div><dt>Téléphone requis</dt><dd>Non</dd></div>
+          <div><dt>Traceurs sur ce site</dt><dd>0</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="faq" aria-labelledby="faq-title">
+      <div class="container faq">
+        <div class="faq__aside">
+          <p class="section__label"><span>04</span>FAQ</p>
+          <h2 class="section__title" id="faq-title">Les questions qui reviennent.</h2>
+          <p class="section__intro">Tout est gratuit et ouvert. Le reste est ici.</p>
+        </div>
+
+        <div class="faq__list">
+          <details name="faq">
+            <summary>Faut-il un compte ou une adresse e-mail&nbsp;?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Aucun de mes sites ne demande d’adresse e-mail ni de numéro de téléphone. Selon le projet, un simple pseudo peut suffire pour retrouver tes posts ou tes amis.</p>
+          </details>
+          <details name="faq">
+            <summary>Les projets sont-ils vraiment gratuits&nbsp;?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Oui. Pas d’abonnement, pas de version premium, pas de publicité. L’hébergement repose sur l’offre gratuite de Render.</p>
+          </details>
+          <details name="faq">
+            <summary>Où trouver le code source&nbsp;?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Tous les projets sont open source. Les liens vers les dépôts seront regroupés ici au fur et à mesure&nbsp;; en attendant, chaque projet reste ouvert.</p>
+          </details>
+          <details name="faq">
+            <summary>Pourquoi RobotbotWeb n’est pas encore disponible&nbsp;?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Parce qu’un navigateur demande beaucoup plus de travail qu’un site. Rien n’est publié pour l’instant et aucune date n’est annoncée. Je préfère ne pas promettre avant d’avoir quelque chose de stable.</p>
+          </details>
+          <details name="faq">
+            <summary>Pourquoi le premier chargement est parfois lent&nbsp;?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Les sites sont hébergés sur l’offre gratuite de Render, qui met les services en veille après une période d’inactivité. Le réveil prend quelques secondes, ensuite c’est normal.</p>
+          </details>
+          <details name="faq">
+            <summary>Y a-t-il des cookies ou des traceurs&nbsp;?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Pas sur ce site&nbsp;: aucun outil d’analyse, aucune publicité, aucune requête vers un domaine tiers. Les polices sont hébergées directement avec le site.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="#top" aria-label="Robotbot — retour en haut">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <circle class="brand__pupil" cx="16" cy="16" r="2.25"/>
+            </svg>
+            <span class="brand__word">robotbot<span class="brand__dot">.</span></span>
+          </a>
+          <p>Des projets web indépendants.<br>Ouverts, gratuits, sans e-mail.</p>
+        </div>
+
+        <div class="footer__nav">
+          <nav aria-labelledby="footer-projets">
+            <h2 id="footer-projets">Projets</h2>
+            <ul>
+              <li><a href="#chat">RobotbotChat V2</a></li>
+              <li><a href="#poste">RobotbotPoste</a></li>
+              <li><a href="#jeux">RobotbotJeux</a></li>
+              <li><a href="#allerconiard">RobotbotAllerConiard</a></li>
+              <li><a href="#web">RobotbotWeb</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-site">
+            <h2 id="footer-site">Le site</h2>
+            <ul>
+              <li><a href="#projets">Projets</a></li>
+              <li><a href="#principes">Principes</a></li>
+              <li><a href="#apropos">À propos</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <p class="footer__word" aria-hidden="true">robotbot<span>.</span></p>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Robotbot</p>
+        <p>Hébergé sur Render, offre gratuite. Premier chargement parfois lent.</p>
+        <p>Site fait à la main — aucun framework, aucun traceur.</p>
+        <a href="#top">Haut de page&nbsp;↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
